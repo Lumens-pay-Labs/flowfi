@@ -5,7 +5,7 @@ title: Batch operations
 # Batch operations
 
 `batch_withdraw(stream_ids, recipient)` withdraws up to
-[`MAX_BATCH_WITHDRAW`](https://github.com/LabsCrypt/flowfi/blob/main/contracts/stream_contract/src/types.rs)
+[`MAX_BATCH_WITHDRAW`](https://github.com/Lumens-pay-Labs/flowfi/blob/main/contracts/stream_contract/src/types.rs)
 (30) streams in one transaction — one signature, one fee, N payouts.
 
 ```mermaid

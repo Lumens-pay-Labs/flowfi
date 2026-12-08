@@ -34,7 +34,7 @@ const nextConfig: NextConfig = {
     return [
       {
         // Redirect legacy duplicated route `/streams/streams/:streamId` → `/streams/:id`
-        // See: https://github.com/LabsCrypt/flowfi/issues/1084
+        // See: https://github.com/Lumens-pay-Labs/flowfi/issues/1084
         source: "/streams/streams/:streamId",
         destination: "/streams/:streamId",
         permanent: true,

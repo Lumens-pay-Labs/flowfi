@@ -6,7 +6,7 @@ labels: security
 assignees: ''
 ---
 
-**Do not report vulnerabilities here.** Public issues are visible to everyone. Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/LabsCrypt/flowfi/security/advisories/new) as described in our [Security Policy](../../SECURITY.md). Anything that could be exploited must go through that private channel.
+**Do not report vulnerabilities here.** Public issues are visible to everyone. Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/Lumens-pay-Labs/flowfi/security/advisories/new) as described in our [Security Policy](../../SECURITY.md). Anything that could be exploited must go through that private channel.
 
 Use this template only for non-sensitive topics, such as hardening suggestions, questions about the security policy, or dependency hygiene.
 

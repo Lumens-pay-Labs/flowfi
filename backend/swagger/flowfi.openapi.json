@@ -6,7 +6,7 @@
     "description": "API documentation for FlowFi - Real-time payment streaming on Stellar\n\n## Performance & Caching\nThe API implements caching for frequently accessed endpoints, such as claimable amount calculations. \n- **Claimable Cache TTL**: 5 seconds\n- **Invalidation**: Automatically cleared when a withdrawal event occurs.\n\n## Sandbox Mode\n\nFlowFi API supports sandbox mode for labelling test traffic.\n\n**Enable Sandbox Mode:**\n- Header: `X-Sandbox-Mode: true`\n- Query Parameter: `?sandbox=true`\n\nSandbox mode is only available when the server is started with\n`SANDBOX_MODE_ENABLED=true`.\n\n**Sandbox Features:**\n- Event payloads returned to sandbox clients are tagged with `_sandbox: true`\n  so test data is distinguishable from production records.\n- Response headers include `X-Sandbox-Mode: true` and `X-Environment: sandbox`.\n\n**Note:** Sandbox mode currently labels requests/responses and tags events; it\ndoes not route traffic to a separate datastore.\n\nSee [Sandbox Mode Documentation](../docs/SANDBOX_MODE.md) for details.",
     "contact": {
       "name": "FlowFi Team",
-      "url": "https://github.com/LabsCrypt/flowfi"
+      "url": "https://github.com/Lumens-pay-Labs/flowfi"
     },
     "license": {
       "name": "MIT",

@@ -1,6 +1,6 @@
 # FlowFi
 
-[![codecov](https://codecov.io/gh/LabsCrypt/flowfi/branch/main/graph/badge.svg)](https://codecov.io/gh/LabsCrypt/flowfi)
+[![codecov](https://codecov.io/gh/Lumens-pay-Labs/flowfi/branch/main/graph/badge.svg)](https://codecov.io/gh/Lumens-pay-Labs/flowfi)
 
 **DeFi Payment Streaming on Stellar**
 

@@ -5,7 +5,7 @@ title: Conditional streams (#1482)
 # Conditional streams — oracle-gated milestones
 
 `create_conditional_stream` escrows a deposit against
-[`ConditionalMilestone`](https://github.com/LabsCrypt/flowfi/blob/main/contracts/stream_contract/src/types.rs)
+[`ConditionalMilestone`](https://github.com/Lumens-pay-Labs/flowfi/blob/main/contracts/stream_contract/src/types.rs)
 tranches. Unlike step tranches, **nothing unlocks by time alone** — each
 tranche waits for its condition to verify true.
 

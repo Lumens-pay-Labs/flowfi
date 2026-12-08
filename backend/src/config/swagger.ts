@@ -35,7 +35,7 @@ does not route traffic to a separate datastore.
 See [Sandbox Mode Documentation](../docs/SANDBOX_MODE.md) for details.`,
       contact: {
         name: 'FlowFi Team',
-        url: 'https://github.com/LabsCrypt/flowfi',
+        url: 'https://github.com/Lumens-pay-Labs/flowfi',
       },
       license: {
         name: 'MIT',

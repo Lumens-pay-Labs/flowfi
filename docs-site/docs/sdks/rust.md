@@ -30,5 +30,5 @@ stream_contract = { path = "../contracts/stream_contract" }
 ```
 
 Or call the deployed contract via
-[`StreamContractClient::new(&env, &contract_address)`](https://github.com/LabsCrypt/flowfi/blob/main/contracts/stream_contract/src/lib.rs)
+[`StreamContractClient::new(&env, &contract_address)`](https://github.com/Lumens-pay-Labs/flowfi/blob/main/contracts/stream_contract/src/lib.rs)
 after uploading the WASM.

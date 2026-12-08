@@ -10,9 +10,9 @@ Please read this document carefully before opening a Pull Request.
 
 Have questions before contributing? We've got you covered!
 
-- **Questions about using FlowFi?** → Start a discussion in [GitHub Discussions - Q&A](https://github.com/LabsCrypt/flowfi/discussions/categories/q-a)
-- **Found a bug?** → [Open an Issue](https://github.com/LabsCrypt/flowfi/issues)
-- **Want to suggest a feature?** → [Start a Discussion - Ideas](https://github.com/LabsCrypt/flowfi/discussions/categories/ideas)
+- **Questions about using FlowFi?** → Start a discussion in [GitHub Discussions - Q&A](https://github.com/Lumens-pay-Labs/flowfi/discussions/categories/q-a)
+- **Found a bug?** → [Open an Issue](https://github.com/Lumens-pay-Labs/flowfi/issues)
+- **Want to suggest a feature?** → [Start a Discussion - Ideas](https://github.com/Lumens-pay-Labs/flowfi/discussions/categories/ideas)
 - **Need help setting up?** → Check [Local Development Setup](#local-development-setup) or ask in Discussions
 
 ### Issues vs Discussions

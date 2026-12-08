@@ -111,7 +111,7 @@ Optional:
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/LabsCrypt/flowfi.git
+git clone https://github.com/Lumens-pay-Labs/flowfi.git
 cd flowfi
 ```
 

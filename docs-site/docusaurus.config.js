@@ -13,7 +13,7 @@ const config = {
   tagline: "Streaming payments on Stellar Soroban — build on the FlowFi protocol",
   url: "https://developers.flowfi.xyz",
   baseUrl: "/",
-  organizationName: "LabsCrypt",
+  organizationName: "Lumens-pay-Labs",
   projectName: "flowfi",
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "throw",
@@ -27,7 +27,7 @@ const config = {
         docs: {
           routeBasePath: "/",
           sidebarPath: "./sidebars.js",
-          editUrl: "https://github.com/LabsCrypt/flowfi/edit/main/docs-site/",
+          editUrl: "https://github.com/Lumens-pay-Labs/flowfi/edit/main/docs-site/",
         },
         theme: {
           customCss: "./src/css/custom.css",
@@ -53,7 +53,7 @@ const config = {
           { to: "/api-reference", label: "API Reference", position: "left" },
           { to: "/api-reference/playground", label: "Playground", position: "right" },
           {
-            href: "https://github.com/LabsCrypt/flowfi",
+            href: "https://github.com/Lumens-pay-Labs/flowfi",
             label: "GitHub",
             position: "right",
           },

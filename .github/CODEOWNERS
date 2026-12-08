@@ -3,22 +3,22 @@
 # based on the files changed in a pull request.
 
 # Default owners for the entire repository
-* @LabsCrypt
+* @Lumens-pay-Labs
 
 # Backend
-backend/ @LabsCrypt
+backend/ @Lumens-pay-Labs
 
 # Frontend  
-frontend/ @LabsCrypt
+frontend/ @Lumens-pay-Labs
 
 # Smart contracts
-contracts/ @LabsCrypt
+contracts/ @Lumens-pay-Labs
 
 # Documentation
-docs/ @LabsCrypt
+docs/ @Lumens-pay-Labs
 
 # GitHub workflows and CI/CD
-.github/ @LabsCrypt
+.github/ @Lumens-pay-Labs
 
 # Deployment scripts
-scripts/ @LabsCrypt
+scripts/ @Lumens-pay-Labs

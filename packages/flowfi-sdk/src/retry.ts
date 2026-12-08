@@ -10,7 +10,7 @@
  * respects a server-supplied `Retry-After` header when the error carries one,
  * and fails fast on non-retryable errors (e.g. a 404 for an unknown tx).
  *
- * See: https://github.com/LabsCrypt/flowfi/issues/1520
+ * See: https://github.com/Lumens-pay-Labs/flowfi/issues/1520
  */
 
 export interface PollRetryOptions {

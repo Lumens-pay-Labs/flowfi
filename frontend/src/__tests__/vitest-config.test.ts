@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import fs from 'fs';
 import path from 'path';
 
-// Regression guard for https://github.com/LabsCrypt/flowfi/issues/1281:
+// Regression guard for https://github.com/Lumens-pay-Labs/flowfi/issues/1281:
 // having both vitest.config.ts and vitest.config.mts at the same time makes
 // the resolved test config ambiguous (Vite/Vitest pick one based on
 // extension resolution order, which is not obvious to contributors and can
