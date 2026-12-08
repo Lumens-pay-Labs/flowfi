@@ -3,7 +3,7 @@
 # Full Node toolchain (devDependencies incl. tsc + prisma CLI) compiles the
 # TypeScript and generates the Prisma client. Discarded from the final image.
 # ============================================================================
-FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS builder
+FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS builder
 
 WORKDIR /app
 
@@ -28,7 +28,7 @@ RUN npm run build
 # Stage 2 — production runner
 # Minimal Alpine base, production-only dependencies, non-root `node` user.
 # ============================================================================
-FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS runner
+FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS runner
 
 WORKDIR /app
 
